@@ -84,9 +84,9 @@ function setFooterYear() {
 
 document.addEventListener("DOMContentLoaded", async () => {
   await Promise.all([
-    injectPartial("site-header", "/partials/header.html"),
-    injectPartial("site-footer", "/partials/footer.html"),
-    injectPartial("site-cta-band", "/partials/cta-band.html"),
+    injectPartial("site-header", "partials/header.html"),
+    injectPartial("site-footer", "partials/footer.html"),
+    injectPartial("site-cta-band", "partials/cta-band.html"),
   ]);
 
   setActiveNavLink();
