@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Search Homes - Raman &amp; Philip</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0A192F",
+                        "accent": "#1152d4",
+                        "background-light": "#FFFFFF",
+                        "background-dark": "#0f172a",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        body {
+            font-family: 'Lexend', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="flex items-center bg-white dark:bg-slate-900 px-6 py-4 sticky top-0 z-50 border-b border-slate-100 dark:border-slate-800 justify-between">
+<div class="flex flex-col">
+<h2 class="text-primary dark:text-white text-lg font-bold leading-tight tracking-tight">Raman &amp; Philip</h2>
+<span class="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">Halifax Real Estate</span>
+</div>
+<button class="flex size-10 items-center justify-center rounded-full bg-slate-50 dark:bg-slate-800 border border-slate-100 dark:border-slate-700">
+<span class="material-symbols-outlined text-primary dark:text-slate-300">menu</span>
+</button>
+</header>
+<main class="flex-1 px-6 pt-12 pb-16">
+<div class="max-w-md mx-auto">
+<h1 class="text-primary dark:text-white tracking-tight text-4xl font-bold leading-tight mb-6">
+                Search Homes in Halifax
+            </h1>
+<p class="text-slate-600 dark:text-slate-400 text-lg font-normal leading-relaxed mb-10">
+                Browse every active listing in the Halifax Regional Municipality with our direct MLS access.
+            </p>
+<div class="mb-14">
+<a class="group relative flex flex-col gap-4" href="#">
+<div class="flex items-center w-full h-16 px-6 bg-primary dark:bg-slate-800 text-white rounded-2xl shadow-xl shadow-primary/20 transition-transform active:scale-[0.98] justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent">search</span>
+<span class="text-lg font-semibold tracking-wide">Search MLS Listings</span>
+</div>
+<span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</a>
+<p class="mt-4 text-center text-xs text-slate-400 font-medium uppercase tracking-widest">Direct access to the real estate board</p>
+</div>
+<div class="mb-14">
+<div class="w-full aspect-[4/3] rounded-3xl bg-slate-100 dark:bg-slate-800 overflow-hidden relative shadow-sm">
+<img alt="Modern Halifax home" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkcCOXhcNs1AxjGLoLA01NqH2JufrDAeJppXg3kH6NHTSE_YZoa5_Lgbt5Xxp8t67ucz4Lvx3Z3Ks_ZYRPNO0z5_PI5pFrAu2YJaeQYvvvlac-ysBBODWpxWKDlD6xFTQIGTbryKiiEDpfCo1TxR1J1kf0_TEvtVhH2py4_3UwykTxtYhSR7B9-G0aOVnRgo7phKdYgNOPJp2jb-VzDMmRSz-3WRtMlrzUrALzBFooU7mjN1bmcZG2gIoelxTbSUkYs41VHmhzuTQR"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex items-end p-6">
+<div class="flex items-center gap-2">
+<div class="size-2 rounded-full bg-accent animate-pulse"></div>
+<p class="text-white text-xs font-semibold uppercase tracking-wider">New Listing in South End</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900/50 rounded-[2rem] p-8 border border-slate-100 dark:border-slate-800 text-center">
+<div class="inline-flex items-center justify-center size-12 rounded-2xl bg-white dark:bg-slate-800 shadow-sm mb-6 border border-slate-100 dark:border-slate-700">
+<span class="material-symbols-outlined text-accent text-2xl">chat_bubble</span>
+</div>
+<h3 class="text-primary dark:text-white text-xl font-bold mb-4 leading-tight">
+                    Found something interesting?
+                </h3>
+<p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed mb-8">
+                    Book a quick consultation and we’ll provide full insights before you make a move. From property history to neighborhood trends, we've got you covered.
+                </p>
+<button class="w-full h-14 bg-white dark:bg-slate-800 border-2 border-primary dark:border-slate-600 text-primary dark:text-white font-bold rounded-2xl flex items-center justify-center gap-3 active:scale-95 transition-all shadow-sm">
+<span class="material-symbols-outlined text-xl">calendar_today</span>
+                    Book a Consultation
+                </button>
+</div>
+<div class="mt-16 pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-col items-center gap-4 opacity-60">
+<div class="flex gap-6 grayscale contrast-125">
+<span class="material-symbols-outlined text-3xl">verified_user</span>
+<span class="material-symbols-outlined text-3xl">gavel</span>
+<span class="material-symbols-outlined text-3xl">home_work</span>
+</div>
+<p class="text-[10px] text-center text-slate-500 uppercase tracking-widest leading-loose">
+                    Raman Rai &amp; Philip Shannon<br/>
+                    Licensed Realtors® in Nova Scotia
+                </p>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
